@@ -85,8 +85,14 @@
 
 
 ### 🌼 Projects
-| **NO** | **PERIOD**              | **TITLE**                                            | **SUBJECT**                                                        |
-|--------|-------------------------|------------------------------------------------------|-------------------------------------------------------------|
-| 1      | 2022.03.02 - 2022.06.02 | Gachon-University Project                    | [주차장 공석 알림 서비스 플랫폼 개발](https://github.com/uRibbon/parking_lot_vacancy_detection_service_platform.git)                                    |
-| 2      | 2022.09.05 - 2022.12.13 | Gachon-Kakao Enterprise Project                         | [설문조사 기반 데이터 공유 플랫폼 개발](https://github.com/uRibbon/survey_platform_project)                                            |
-| 2      | 2023.10.23 - 2023.11.02 | LG CNS U-CAMP Project                         | [반려견 악세사리 제품군 쇼핑몰 웹페이지 개발](https://github.com/uRibbon/petshop_web_project)                                            |
+
+| **NO** | **PERIOD** | **TITLE** | **SUBJECT** |
+|:---:|:---:|---|---|
+| 1 | 2022.03.02 - 2022.06.02 | Gachon-University Project | [주차장 공석 알림 서비스 플랫폼 개발](https://github.com/uRibbon/parking_lot_vacancy_detection_service_platform.git) |
+| 2 | 2022.09.05 - 2022.12.13 | Gachon-Kakao Enterprise Project | [설문조사 기반 데이터 공유 플랫폼 개발](https://github.com/uRibbon/survey_platform_project) |
+| 3 | 2023.10.23 - 2023.11.02 | LG CNS U-CAMP Project | [반려견 액세서리 제품군 쇼핑몰 웹페이지 개발](https://github.com/uRibbon/petshop_web_project) |
+| 4 | 2024.01 - 2024.03 | LG U+ Operating Work Management System (SI) | 운영작업 관리 시스템 기능 개발 |
+| 5 | 2024.06 - 2024.07 | LG U+ Equipment Management System (SI) | 장비관리 시스템 기능 개발 |
+| 6 | 2025.02 ~ | LG Chem Biotechnology Analysis Management System (SM) | 생명공학 분석관리 시스템 유지보수 |
+| 7 | 2025.02 ~ | LG Chem Petrochemical Analysis Management System (SM) | 석유화학 분석관리 시스템 유지보수 |
+| 8 | 2026.08 - 2026.12 | LG Chem Petrochemical Analysis Management System (SI) | 통계 조회 쿼리 개선 및 데이터 정합성 확보<br>자동화 실험 포함 조회 기능 확장<br>Component 기반 화면 자동 새로고침 기능 개발<br>기존 버튼 이벤트 오류 분석 및 수정 |

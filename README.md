@@ -1,12 +1,6 @@
 ![header](https://capsule-render.vercel.app/api?type=Waving&color=0:FFCCE5,100:FFFFCC&fontColor=FFF&height=200&section=header&text=EveryDay%20Shining,%20For%20Stella✨&fontSize=50&animation=twinkling)
 
 
-### 💌 Current Studying
-![](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=React&logoColor=black) 
-![](https://img.shields.io/badge/Java-007396?style=flat-square&logo=Conda-Forge&logoColor=white)
-
-
-
 ### ✨ Study Factory
 🏫 Gachon University | GlobalBusiness & ComputerEngineering(DoubleMajor) | 2019.03~2023.02
 <br>

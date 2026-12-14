@@ -102,7 +102,7 @@
 
 주차장 빈자리 탐지 및 알림을 주제로 진행한 프로젝트입니다.
 
-🔗 [프로젝트 저장소](https://github.com/uRibbon/parking_lot_vacancy_detection_service_platform)
+🔗 [프로젝트 소개](./projects/parking-vacancy-platform.md) · [프로젝트 저장소](https://github.com/uRibbon/parking_lot_vacancy_detection_service_platform)
 
 ---
 

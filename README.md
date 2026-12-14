@@ -4,15 +4,15 @@
 
 # 👋 안녕하세요, 백엔드 개발자 서유리입니다.
 
-### 문제의 원인을 끝까지 추적하고, 데이터와 기능의 정확성을 개선하는 개발자
+### 🔍 문제의 원인을 끝까지 추적하고, 데이터와 기능의 정확성을 개선하는 개발자
 
-**Java · Spring Framework · SQL · WebSquare**
+**💻 Java · 🌱 Spring Framework · 🗄️ SQL · 🧩 WebSquare**
 
-기업 업무 시스템의 개발(SI)과 운영(SM)을 경험하며  
-새로운 기능을 구현하는 것에서 나아가 기존 시스템의 흐름을 이해하고  
-오류의 원인을 분석해 더 정확하고 안정적으로 동작하도록 개선해 왔습니다.
+🏢 기업 업무 시스템의 개발(SI)과 운영(SM)을 경험했습니다.  
+🔎 새로운 기능을 구현하는 데 그치지 않고, 기존 시스템의 흐름과 데이터 처리 과정을 이해합니다.  
+🛠️ 로그·소스코드·SQL을 바탕으로 오류의 원인을 분석하고, 더 정확하고 안정적으로 동작하도록 개선하는 일을 중요하게 생각합니다.
 
-[Career](./career/README.md) · [Projects](./projects) · [Growth & Learning](./growth/README.md)
+[💼 Career](./career/README.md) · [🚀 Projects](./projects) · [🌱 Growth & Learning](./growth/README.md)
 
 </div>
 
